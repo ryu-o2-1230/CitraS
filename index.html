@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>CitraS | 服と、ひとと、表現を。</title>
+<meta name="description" content="モデルとファッションクリエイターをつなぐ、撮影コラボレーションのためのサービス。">
+<meta name="theme-color" content="#f6f5ef">
+<link rel="stylesheet" href="style.css">
+<script defer src="config.js"></script><script defer src="app.js"></script>
+</head>
+<body>
+<header class="header wrap"><a href="#" class="logo" aria-label="CitraS ホーム">Citra<span>S</span><i></i></a><nav aria-label="メイン"><a href="#discover">探す</a><a href="#how">使い方</a><a class="button small dark" href="#join">参加する <span>↗</span></a></nav></header>
+<main>
+<section class="hero wrap">
+<div class="hero-copy"><div class="eyebrow"><span class="dot"></span><span id="phase">サービス準備中</span></div><h1>服と、ひとと、<br>表現を<span class="accent">。</span></h1><p>着る人と、つくる人。<br>ファッションをもっと自由に、もっと身近に。<br>CitraSは、撮影コラボレーションの出会いをつくります。</p><div class="actions"><a href="#model-card" class="button dark">モデルとして参加 <span>↗</span></a><a href="#creator-card" class="button outline">クリエイターとして参加 <span>↗</span></a></div></div>
+<div class="hero-visual" role="img" aria-label="ファッションのイメージビジュアル"><div class="hero-art"></div><div class="visual-label">CitraS / Fashion collaboration</div><span class="visual-note">IMAGE VISUAL</span></div>
+</section>
+<section class="strip"><div class="wrap strip-inner"><span>MODEL</span><span class="cross">×</span><span>CREATOR</span><span class="cross">×</span><span>FASHION</span></div></section>
+<section id="discover" class="wrap section">
+<div class="section-heading"><div><div class="eyebrow">DISCOVER</div><h2>出会いを探す</h2></div><p>興味のある相手を見つけたら、<br>公開された連絡先から直接相談できます。</p></div>
+<div class="toolbar"><div class="tabs" role="group" aria-label="掲載種別"><button class="tab active" data-role="all" aria-pressed="true">すべて</button><button class="tab" data-role="model" aria-pressed="false">モデル</button><button class="tab" data-role="creator" aria-pressed="false">クリエイター・募集</button></div><label class="search"><span aria-hidden="true">⌕</span><input id="search" type="search" placeholder="エリア・ジャンル・名前" aria-label="掲載内容を検索"></label></div>
+<div id="listing-count" class="count" aria-live="polite"></div><div id="listings" class="listings"></div>
+<template id="empty-template"><div class="empty"><div class="empty-mark">✳</div><h3>まだ公開中の掲載はありません。</h3><p>これからモデルやクリエイターの参加を募っていきます。</p><a class="button outline small" href="#join">参加方法を見る ↗</a></div></template>
+</section>
+<section id="how" class="guide"><div class="wrap section"><div class="eyebrow">HOW IT WORKS</div><h2>3つのステップで、コラボへ。</h2><div class="steps"><article><span>01</span><h3>参加する</h3><p>活動エリアや撮影したいジャンル、公開可能なSNSなどを知らせます。</p></article><article><span>02</span><h3>相手を探す</h3><p>公開プロフィールや撮影募集をチェック。気になる相手に直接連絡します。</p></article><article><span>03</span><h3>撮影する</h3><p>報酬、衣服の扱い、撮影場所、写真の利用範囲を事前に双方で確認します。</p></article></div></div></section>
+<section id="join" class="wrap section"><div class="section-heading"><div><div class="eyebrow">JOIN CITRAS</div><h2>あなたの表現を、次へ。</h2></div><p>立場を選んで参加方法を確認してください。</p></div><div class="join-grid"><article class="join-card" id="model-card"><span class="eyebrow">FOR MODELS</span><h3>被写体になりたい</h3><p>服を着て作品作りに参加したい方へ。経験の有無を問いません。</p><ul><li>ポートフォリオ作り</li><li>ファッション撮影への参加</li><li>新しいクリエイターとの出会い</li></ul><button class="button dark" data-join="model">モデルの参加方法 ↗</button></article><article class="join-card cream" id="creator-card"><span class="eyebrow">FOR CREATORS</span><h3>衣服を発信したい</h3><p>個人ブランド、服飾学生、デザイナーなど、服を作品として届けたい方へ。</p><ul><li>着用モデルの募集</li><li>ブランド・作品の撮影</li><li>撮影企画の発信</li></ul><button class="button dark" data-join="creator">クリエイターの参加方法 ↗</button></article></div></section>
+<section class="wrap safety section" id="safety"><div><div class="eyebrow">GUIDELINES</div><h2>安心して活動するために</h2></div><div><p>本サービスは18歳以上の方を対象とします。撮影の条件や報酬、肖像・写真の使用許諾は当事者間で事前に確認してください。</p><p>無断撮影、無断転載、威圧的な要求は禁止です。CitraSは契約や支払いの仲介・保証を行いません。公開情報に住所・本名・私的な連絡先を書かないでください。</p></div></section>
+</main>
+<footer><div class="wrap footer"><a class="logo" href="#">Citra<span>S</span><i></i></a><div><a href="#safety">利用ガイド</a><button id="privacy" class="text-button">個人情報の取り扱い</button><button id="contact" class="text-button">お問い合わせ</button></div><small>© CitraS</small></div></footer>
+<dialog id="dialog"><button class="close" aria-label="閉じる">×</button><div id="dialog-content"></div></dialog>
+</body></html>
